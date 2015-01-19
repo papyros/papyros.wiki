@@ -1,4 +1,4 @@
-We plan to use OSTree for system versions. But we can also use it for apps and app runtimes. GNOME is working on App Bundles and Sandboxing, and we should reuse as much of their work as possible.
+We plan to use OSTree for system versions. But we can also use it for apps and app runtimes. GNOME is working on [App Bundles and Sandboxing](https://wiki.gnome.org/Projects/SandboxedApps), and we should reuse as much of their work as possible.
 
 The system itself only contains:
 
@@ -7,7 +7,7 @@ The system itself only contains:
  * Desktop framework, used by the compositor
  * Material Design framework used by the compositor itself
  * Papyros shell
- * XDG App, the tool for managing app bundles
+ * [XDG App](https://github.com/alexlarsson/xdg-app), the tool for managing app bundles
 
 Then, the `io.papyros.Platform` runtime would contain:
 
