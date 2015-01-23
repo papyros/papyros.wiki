@@ -16,3 +16,9 @@ Then, the `io.papyros.Platform` runtime would contain:
  * Other QML/Qt packages we decide to ship
 
 This would ensure we can have a rolling base OS with apps that depend on different runtimes and support upgrading apps and the OS independently without problems.
+
+TODO:
+
+ - [ ] Set up server to host the runtime
+ - [ ] Create a tool to create runtimes based on a list of Arch packages or custom PKGBUILDs
+ - [ ] Create tool to create app bundles based on a PKGBUILD
