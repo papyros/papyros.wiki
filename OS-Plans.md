@@ -1,4 +1,4 @@
-### Goals ###
+### Features ###
 
 * Provide an out-of-the-box experience for end users
 * Nice graphical installer
@@ -6,6 +6,12 @@
 * Readonly filesystem to prevent messing up the base OS
 * Rolling release to always deliver the latest software and apps
 * Use cross-distro app packaging using App Bundles
+
+### Goals ###
+
+* Create a Papyros Core that consists of OSTree, xdg-app, and a base Arch system. 
+* Along with this we would have the scripts and tools necessary to generate a Papyros Core system or a full Papyros system with the desktop shell, login screen, and other GUI features
+* Infrastructure for distributing new versions of Papyros and Papyros Core over HTTP to installations via OSTree
 
 ### Technologies to Use ###
 
