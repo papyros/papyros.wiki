@@ -12,6 +12,7 @@
 * [Arch Linux](http://archlinux.org)
 * [OSTree](https://wiki.gnome.org/Projects/OSTree)
 * [App Bundles and xdg-app](https://wiki.gnome.org/Projects/SandboxedApps)
+* [Calamares cross-distro OS installer](https://github.com/calamares/)
 
 ### Discussions on Google+ ###
 
