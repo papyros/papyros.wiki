@@ -9,9 +9,9 @@
 
 ### Technologies to Use ###
 
-* Arch Linux
-* OSTree
-* App Bundles and xdg-app
+* [Arch Linux](http://archlinux.org)
+* [OSTree](https://wiki.gnome.org/Projects/OSTree)
+* [App Bundles and xdg-app](https://wiki.gnome.org/Projects/SandboxedApps)
 
 ### Discussions on Google+ ###
 
