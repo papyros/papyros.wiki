@@ -5,6 +5,7 @@
 ### Planning Stage ###
 
 * Files
+* App Store
 
 ### Ideas ###
 
@@ -12,3 +13,4 @@
 * Documents
 * Photos
 * Videos
+* Maps
