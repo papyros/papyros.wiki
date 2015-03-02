@@ -1,4 +1,5 @@
 Please feel free to edit this wiki page with additional TODO items or ideas.
+
 ### TODO List
 
  - [ ] Port projects to CMake
@@ -59,7 +60,15 @@ Please feel free to edit this wiki page with additional TODO items or ideas.
 
 ### Use KDE frameworks wherever possible
 
- * See the [KFrameworks](https://github.com/papyros/papyros/wiki/KFrameworks) wiki page.
+ We should reuse the KDE Frameworks wherever possible to reuse good code and reduce technical debt. 
+ 
+ * [Solid](http://api.kde.org/frameworks-api/frameworks5-apidocs/solid/html/index.html) - Use this for device detection and possibly battery info.
+ * [Sonnet](http://api.kde.org/frameworks-api/frameworks5-apidocs/sonnet/html/index.html) - Use for spellchecking.
+ * [KUnitConversion](http://api.kde.org/frameworks-api/frameworks5-apidocs/kunitconversion/html/index.html) - Unit conversion in the calculator and dashboard.
+ * KCoreAddons
+   * [KFormat](http://api.kde.org/frameworks-api/frameworks5-apidocs/kcoreaddons/html/classKFormat.html) - Use KFormat for formatting data sizes in Files 
+   * [KUser](http://api.kde.org/frameworks-api/frameworks5-apidocs/kcoreaddons/html/classKUser.html) - User info in the shell
+
 
 ### Style existing apps
 
