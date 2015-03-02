@@ -53,14 +53,9 @@ Please feel free to edit this wiki page with additional TODO items or ideas.
 		CMakeLists.txt
 		...
 
-### Investigate using GreenIsland or parts of Hawaii shell
+### Use existing frameworks wherever possible
 
- * GreenIsland would let us write a plugin for the shell
- * Hawaii has QML plugins we may be able to reuse
-
-### Use KDE frameworks wherever possible
-
- We should reuse the KDE Frameworks wherever possible to reuse good code and reduce technical debt. 
+ We should reuse the KDE Frameworks and other libraries wherever possible to reuse good code and reduce technical debt. 
  
  * [Solid](http://api.kde.org/frameworks-api/frameworks5-apidocs/solid/html/index.html) - Use this for device detection and possibly battery info.
  * [Sonnet](http://api.kde.org/frameworks-api/frameworks5-apidocs/sonnet/html/index.html) - Use for spellchecking.
@@ -68,7 +63,13 @@ Please feel free to edit this wiki page with additional TODO items or ideas.
  * KCoreAddons
    * [KFormat](http://api.kde.org/frameworks-api/frameworks5-apidocs/kcoreaddons/html/classKFormat.html) - Use KFormat for formatting data sizes in Files 
    * [KUser](http://api.kde.org/frameworks-api/frameworks5-apidocs/kcoreaddons/html/classKUser.html) - User info in the shell
+ * [QtXDG](https://github.com/lxde/libqtxdg) has a nice DesktopFile implementation
 
+
+### Investigate using GreenIsland or parts of Hawaii shell
+
+ * GreenIsland would let us write a plugin for the shell
+ * Hawaii has QML plugins we may be able to reuse
 
 ### Style existing apps
 
