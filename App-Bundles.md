@@ -11,9 +11,11 @@ The system itself only contains:
 
 Then, the `io.papyros.Platform` runtime would contain:
 
- * A specific version of Qt 5 (probably, though not sure if we need to bundle this separately)
+ * A specific version of Qt 5
  * Material Design framework
- * Other QML/Qt packages we decide to ship
+ * libpapyros
+ * KDE frameworks
+ * Any other packages
 
 This would ensure we can have a rolling base OS with apps that depend on different runtimes and support upgrading apps and the OS independently without problems.
 
