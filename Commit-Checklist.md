@@ -2,7 +2,7 @@ Commit Checklist
 ----------------
 
 Correct code
-  * Did the code run - do this even for merge requests!
+  * Did the code build and run?
   * Does the code work as expected?
   * Is the code as simple as possible?
   * Do all the tests pass, and were they updated if necessary for the specified changes?
@@ -12,9 +12,14 @@ Correct code
   * Did you fix any related TODOs or FIXMEs?
   * Did you document any missing functionality that will be added later?
 
+Performance and Optimization
+  * Does the code perform well on the target device (if the target device is mobile)?
+  * Does the code introduce any performance regressions?
+  * Are there any obvious optimizations that can be made?
+
 Security and errors
   * Are all inputs to a method properly sanitized?
-  * Are there any potential edge cases?
+  * Are there any potential edge cases that aren't being handled?
   * Did you fix any warnings related to your changes?
   
 Neatness and syntax
@@ -23,6 +28,8 @@ Neatness and syntax
   * Are all related comments up to date and as clear as possible?
   * Are all variable and method names as clear as possible?
   * Were all variable names and strings spell-checked?
+  * Does the code follow any project formatting or structure guidelines?
+    * For Python code, use [flake8](https://flake8.readthedocs.org/) to ensure the code passes PyFlakes and PEP 8 guidelines.
   
 Dead code
   * Did you remove any now-obsolete code?
