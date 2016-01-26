@@ -24,6 +24,7 @@ Security and errors
   
 Neatness and syntax
   * Does the commit message correctly explain the changes, and why they are being made?
+  * Does the commit message follow any project guidelines ([Conventional Changelog](https://github.com/ajoslin/conventional-changelog/blob/master/conventions/angular.md), etc.)?
   * Could the commit be broken into separate chunks?
   * Are all related comments up to date and as clear as possible?
   * Are all variable and method names as clear as possible?
