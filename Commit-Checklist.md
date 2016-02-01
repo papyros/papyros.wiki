@@ -14,6 +14,7 @@ _**NOTE:** This guide is only for final commits that go into your project's `dev
   * Does this break any related behavior, or bring back old bugs?
   * Did you fix any related TODOs or FIXMEs?
   * Did you document any missing functionality that will be added later, creating additional tickets as necessary?
+  * If the project is set up for internationalization, are all new strings marked for translation?
 
 **Performance and Optimization**
   * Does the code perform well on the target device (if the target device is mobile)?
